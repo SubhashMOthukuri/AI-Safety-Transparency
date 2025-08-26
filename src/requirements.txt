@@ -1,0 +1,44 @@
+# Core dependencies
+SQLAlchemy>=2.0.0
+psycopg2-binary>=2.9.0  # PostgreSQL adapter
+PyJWT>=2.8.0  # JWT token handling
+cryptography>=41.0.0  # Enhanced security features
+openai>=1.0.0  # OpenAI API client
+python-dotenv>=1.0.0  # Environment variable management
+
+# Web API dependencies
+fastapi>=0.104.0  # FastAPI web framework
+uvicorn[standard]>=0.24.0  # ASGI server for FastAPI
+pydantic>=2.0.0  # Data validation for FastAPI
+slowapi>=0.1.9  # Rate limiting for FastAPI
+requests>=2.31.0  # HTTP library for red-team testing
+python-multipart>=0.0.6  # Required for file uploads
+
+# Optional: For additional database support
+# mysqlclient>=2.1.0  # MySQL adapter
+# pymongo>=4.5.0  # MongoDB adapter
+
+# Development and testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.0.0  # Coverage reporting
+pytest-benchmark>=4.0.0  # Performance benchmarking
+black>=23.0.0  # Code formatting
+flake8>=6.0.0  # Linting
+
+# Logging and monitoring
+structlog>=23.1.0  # Structured logging
+
+# Security
+bcrypt>=4.0.0  # Password hashing (alternative to built-in)
+passlib>=1.7.4  # Password hashing utilities
+PyJWT>=2.8.0  # JWT token handling
+pydantic-settings>=2.0.0  # Environment-based configuration
+cryptography>=41.0.0  # Enhanced security features
+pyotp>=2.8.0  # Two-factor authentication (TOTP)
+qrcode>=7.4.0  # QR code generation for 2FA
+Pillow>=10.0.0  # Image processing for QR codes
+pandas>=2.0.0  # Data manipulation for export/import
+openpyxl>=3.1.0  # Excel file support
+psutil>=5.9.0  # System metrics collection
+aiohttp>=3.8.0  # Async HTTP client for alerts
